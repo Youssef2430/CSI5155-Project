@@ -1,0 +1,53 @@
+{
+  "baseline": {
+    "accuracy": 0.6952191235059761,
+    "precision_macro": 0.4751355497831834,
+    "recall_macro": 0.3356122488089176,
+    "f1_macro": 0.37282551397174446,
+    "roc_auc_macro": 0.8727069073727873
+  },
+  "resnet50": {
+    "accuracy": 0.8117529880478087,
+    "precision_macro": 0.6996965302468781,
+    "precision_weighted": 0.817877872712685,
+    "recall_macro": 0.7297516559924261,
+    "recall_weighted": 0.8117529880478087,
+    "f1_macro": 0.7103703698170565,
+    "f1_weighted": 0.8130799798144854,
+    "roc_auc_macro": 0.9556906519654336,
+    "roc_auc_weighted": 0.9406833629342342,
+    "per_class_f1": {
+      "akiec": 0.575,
+      "bcc": 0.6507936507936508,
+      "bkl": 0.6321243523316062,
+      "df": 0.6666666666666666,
+      "mel": 0.6188340807174888,
+      "nv": 0.9006024096385542,
+      "vasc": 0.9285714285714286
+    },
+    "per_class_roc_auc": {
+      "akiec": 0.9475436179981634,
+      "bcc": 0.9777795733678087,
+      "bkl": 0.9405341880341881,
+      "df": 0.9635995955510617,
+      "mel": 0.9214764439187858,
+      "nv": 0.9389732949601768,
+      "vasc": 0.9999278499278499
+    }
+  },
+  "training_history": {
+    "final_train_loss": 0.05636005671379487,
+    "final_val_loss": 0.9061970292736987,
+    "final_train_acc": 98.08988764044943,
+    "final_val_acc": 79.62037962037962,
+    "best_val_acc": 83.71628371628371
+  },
+  "hyperparameters": {
+    "learning_rate": 0.0001,
+    "epochs": 25,
+    "batch_size": 32,
+    "optimizer": "Adam",
+    "weight_decay": 0.0001,
+    "scheduler": "CosineAnnealingLR"
+  }
+}

@@ -1,0 +1,9 @@
+*.pdf
+data/
+dataset_files/
+venv/
+*.zip
+*.md
+__pycache__
+visualizations.py
+.DS_Store

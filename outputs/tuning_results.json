@@ -1,0 +1,20 @@
+[
+  {
+    "learning_rate": 1e-05,
+    "val_acc": 74.22577422577423,
+    "final_train_loss": 0.6167737043711293,
+    "final_val_loss": 0.6820685766870156
+  },
+  {
+    "learning_rate": 0.0001,
+    "val_acc": 82.11788211788212,
+    "final_train_loss": 0.25682933374764433,
+    "final_val_loss": 0.6101246561756852
+  },
+  {
+    "learning_rate": 0.001,
+    "val_acc": 70.02997002997003,
+    "final_train_loss": 0.64565207984343,
+    "final_val_loss": 0.82665814095526
+  }
+]

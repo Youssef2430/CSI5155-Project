@@ -1,0 +1,118 @@
+{
+  "binary_classification": {
+    "roc_auc": 0.9173353744351991,
+    "pr_auc": 0.7207889125666659,
+    "optimal_threshold": 0.06680112332105637,
+    "clinical_operating_points": [
+      {
+        "threshold": 0.5,
+        "sensitivity": 0.7326732673267327,
+        "specificity": 0.9027431421446384,
+        "ppv": 0.6548672566371682,
+        "npv": 0.9305912596401028,
+        "accuracy": 0.8685258964143426,
+        "tp": 148,
+        "tn": 724,
+        "fp": 78,
+        "fn": 54
+      },
+      {
+        "threshold": 1.5340825498810773e-08,
+        "sensitivity": 1.0,
+        "specificity": 0.0,
+        "ppv": 0.20119521912350596,
+        "npv": 0,
+        "accuracy": 0.20119521912350596,
+        "tp": 202,
+        "tn": 0,
+        "fp": 802,
+        "fn": 0
+      },
+      {
+        "threshold": 1.5340825498810773e-08,
+        "sensitivity": 1.0,
+        "specificity": 0.0,
+        "ppv": 0.20119521912350596,
+        "npv": 0,
+        "accuracy": 0.20119521912350596,
+        "tp": 202,
+        "tn": 0,
+        "fp": 802,
+        "fn": 0
+      },
+      {
+        "threshold": 1.5340825498810773e-08,
+        "sensitivity": 1.0,
+        "specificity": 0.0,
+        "ppv": 0.20119521912350596,
+        "npv": 0,
+        "accuracy": 0.20119521912350596,
+        "tp": 202,
+        "tn": 0,
+        "fp": 802,
+        "fn": 0
+      },
+      {
+        "threshold": 0.06680112332105637,
+        "sensitivity": 0.8960396039603961,
+        "specificity": 0.7955112219451371,
+        "ppv": 0.5246376811594203,
+        "npv": 0.9681335356600911,
+        "accuracy": 0.8157370517928287,
+        "tp": 181,
+        "tn": 638,
+        "fp": 164,
+        "fn": 21
+      }
+    ]
+  },
+  "calibration": {
+    "brier_score": 0.10863436126973791,
+    "expected_calibration_error": 0.11299672467537611
+  },
+  "fairness": {
+    "sex": {
+      "male": {
+        "n": 550,
+        "accuracy": 0.7763636363636364,
+        "binary_auc": 0.9076338861897583,
+        "sensitivity": 0.7637795275590551,
+        "specificity": 0.8770685579196218,
+        "n_malignant": 127,
+        "n_benign": 423
+      },
+      "female": {
+        "n": 446,
+        "accuracy": 0.8587443946188341,
+        "binary_auc": 0.9283378256963163,
+        "sensitivity": 0.68,
+        "specificity": 0.9353099730458221,
+        "n_malignant": 75,
+        "n_benign": 371
+      }
+    },
+    "age": {
+      "<40": {
+        "n": 249,
+        "accuracy": 0.8433734939759037,
+        "binary_auc": 0.8597537514428626,
+        "sensitivity": 0.2608695652173913,
+        "specificity": 0.9336283185840708
+      },
+      "40-60": {
+        "n": 480,
+        "accuracy": 0.8583333333333333,
+        "binary_auc": 0.9518359771994167,
+        "sensitivity": 0.8301886792452831,
+        "specificity": 0.9180327868852459
+      },
+      ">60": {
+        "n": 271,
+        "accuracy": 0.6974169741697417,
+        "binary_auc": 0.8600985221674877,
+        "sensitivity": 0.7777777777777778,
+        "specificity": 0.8068965517241379
+      }
+    }
+  }
+}

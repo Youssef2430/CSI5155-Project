@@ -1,0 +1,32 @@
+{
+  "train_size": 8010,
+  "val_size": 1001,
+  "test_size": 1004,
+  "train_class_distribution": {
+    "nv": 5379,
+    "mel": 891,
+    "bkl": 876,
+    "bcc": 411,
+    "akiec": 256,
+    "vasc": 110,
+    "df": 87
+  },
+  "val_class_distribution": {
+    "nv": 657,
+    "bkl": 119,
+    "mel": 108,
+    "bcc": 51,
+    "akiec": 35,
+    "vasc": 18,
+    "df": 13
+  },
+  "test_class_distribution": {
+    "nv": 669,
+    "mel": 114,
+    "bkl": 104,
+    "bcc": 52,
+    "akiec": 36,
+    "df": 15,
+    "vasc": 14
+  }
+}
