@@ -4,6 +4,7 @@ dataset_files/
 venv/
 *.zip
 *.md
+!README.md
 __pycache__
 visualizations.py
 .DS_Store
